@@ -1,0 +1,46 @@
+{
+  "dataset": "ashraq/fashion-product-images-small",
+  "data_revision": "3859c76db2f6f3d3b9a3863345e3ccdbff75879d",
+  "encoder_revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+  "items": 1200,
+  "seed": 42,
+  "train": 720,
+  "validation": 240,
+  "test": 240,
+  "selected": "clip_metric",
+  "validation_models": {
+    "clip": {
+      "recall@1": 0.2125,
+      "recall@5": 0.4,
+      "recall@10": 0.525,
+      "mrr": 0.30285537703787263
+    },
+    "clip_metric": {
+      "recall@1": 0.6875,
+      "recall@5": 0.9125,
+      "recall@10": 0.9625,
+      "mrr": 0.7863999903896214
+    }
+  },
+  "query_protocol": "Deterministic crop, rotation, brightness and JPEG perturbations",
+  "test_models": {
+    "color_histogram": {
+      "recall@1": 0.22083333333333333,
+      "recall@5": 0.3458333333333333,
+      "recall@10": 0.4375,
+      "mrr": 0.28921440552932853
+    },
+    "clip": {
+      "recall@1": 0.30833333333333335,
+      "recall@5": 0.5291666666666667,
+      "recall@10": 0.6083333333333333,
+      "mrr": 0.41318005289887966
+    },
+    "clip_metric": {
+      "recall@1": 0.6875,
+      "recall@5": 0.9166666666666666,
+      "recall@10": 0.95,
+      "mrr": 0.7874054096848214
+    }
+  }
+}
