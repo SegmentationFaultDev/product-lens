@@ -39,7 +39,7 @@ FAISS `IndexFlatIP` ищет по нормализованным вектора�
 
 ```bash
 gh auth login
-gh repo clone SegFaultEnjoyer88005553535/product-lens
+gh repo clone SegmentationFaultDev/product-lens
 cd product-lens
 uv sync --locked
 gh release download v0.1.0 --pattern artifacts.tar.gz
